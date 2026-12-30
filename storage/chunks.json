@@ -1,0 +1,97 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "built_at": "2026-12-30T00:30:11+00:00",
+  "chunk_count": 10,
+  "chunks": [
+    {
+      "chunk_id": "store-information-guide-01",
+      "section": "Store Information Guide",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "text": "Store Information Guide\nStride Sportswear - Store Information Guide Internal reference for store staff and the customer service team. Last updated: March 2026. Questions about this document go to the store manager."
+    },
+    {
+      "chunk_id": "about-the-store-01",
+      "section": "About the Store",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "text": "About the Store\nStride Sportswear is an independent sportswear retailer in Nasr City, Cairo. It opened in 2019, started by two former running coaches who wanted a shop where customers could be fitted properly instead of guessing a size online. The store carries around 1,200 products from 24 brands and employs 11 people, three of whom are trained gait analysts. The shop floor is 260 square metres, with a small treadmill room at the back used for gait analysis and shoe testing. We are not a franchise and we do not sell through marketplaces. Everything on the website is stock we hold in this store, and every order is packed here."
+    },
+    {
+      "chunk_id": "location-and-parking-01",
+      "section": "Location and Parking",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "text": "Location and Parking\nThe store is at 14 El-Nasr Street, off Abbas El-Akkad, Nasr City, Cairo 11765. It is on the ground floor of the El-Baraka building, next to El-Ezaby pharmacy and about 350 metres from the north gate of City Stars mall. The nearest metro stop is Stadium on line 3, a 12 minute walk. There is an underground car park in the same building with space for 20 cars. Parking is free for the first two hours for customers who spend more than EGP 500, and EGP 15 per hour after that. Street parking outside is metered until 8pm and is usually full on Thursday evenings. The entrance is step-free and the shop floor, fitting area and treadmill room are all reachable by wheelchair, although the lift to the car park is narrow and needs a staff key."
+    },
+    {
+      "chunk_id": "opening-hours-01",
+      "section": "Opening Hours",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "text": "Opening Hours\nSaturday to Thursday the store is open from 10:00 to 22:00. On Friday we open late, from 14:00 to 22:00, because of prayers. During Ramadan the hours change to 11:00 until 23:00 for the whole month. We are closed on 1 January and on the first day of Eid al-Fitr. Last entry is 30 minutes before closing. The gait analysis lab keeps shorter hours: 12:00 to 20:00, Saturday to Thursday only, and it is closed on public holidays. Bookings are 20 minutes long and the last slot starts at 19:30."
+    },
+    {
+      "chunk_id": "product-range-01",
+      "section": "Product Range",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "text": "Product Range\nWe sell road and trail running shoes, training and lifestyle apparel, football kits, basketball shoes, swimwear, kids' sportswear and gym accessories. The main brands are Nike, Adidas, Puma, Asics, Hoka, New Balance, Under Armour and Speedo. Typical price bands: running shoes EGP 2,800 to EGP 6,500; football kits EGP 1,200 to EGP 2,400; compression tops EGP 650 to EGP 1,400; swimwear EGP 450 to EGP 1,900. Sale stock is a separate rail at the back of the store and is marked down by 20 to 50 percent. Sizing runs from EU 39 to EU 48 for men, EU 35 to EU 43 for women and EU 28 to EU 38 for kids. Half sizes are stocked in running shoes only. Three running models are available in a wide fit: the Asics Gel-Kayano 31, the New Balance 860v14 and the Hoka Arahi 7."
+    },
+    {
+      "chunk_id": "sizing-and-fitting-01",
+      "section": "Sizing and Fitting",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "text": "Sizing and Fitting\nGait analysis is free with any shoe purchase and costs EGP 100 without one. It takes about 20 minutes: we film you running on the treadmill for two minutes, measure your arch height and look at the wear pattern on your old shoes, so bring those with you. The analyst then recommends two or three models based on your pronation and weekly mileage. Two things to warn customers about. Hoka and New Balance trail shoes run about half a size small, so most people go up half a size. And our running shoes are not waterproof unless the model name says GTX; the mesh uppers are breathable and will soak through in heavy rain."
+    },
+    {
+      "chunk_id": "returns-and-exchanges-01",
+      "section": "Returns and Exchanges",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "text": "Returns and Exchanges\nCustomers can return anything within 30 days of purchase with the receipt. Items must be unworn, unwashed and have the tags attached. Shoes may be tried on indoors only; if the soles are marked or dirty we cannot take them back. Swimwear, socks and items marked final sale cannot be returned at all. Exchanges for a different size are free and can be done in store the same day. Refunds go back to the original payment method within 5 working days. Cash refunds above EGP 3,000 are paid by bank transfer instead, because the till float is limited. Online orders can be returned in store or sent back by courier, in which case EGP 60 is deducted from the refund to cover the courier."
+    },
+    {
+      "chunk_id": "delivery-and-click-and-collect-01",
+      "section": "Delivery and Click and Collect",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "text": "Delivery and Click and Collect\nDelivery inside Cairo and Giza takes 1 to 2 working days and costs EGP 45, free on orders above EGP 1,500. Other governorates take 2 to 4 working days and cost EGP 70. Click and Collect orders are ready within 2 hours during opening hours and are held for 3 days before the order is cancelled and refunded."
+    },
+    {
+      "chunk_id": "payment-and-loyalty-01",
+      "section": "Payment and Loyalty",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "text": "Payment and Loyalty\nWe accept cash, Visa and Mastercard, Meeza cards, InstaPay, Apple Pay and Valu instalments. Valu is available on orders from EGP 1,000, split over 3 or 6 months. Stride Club members earn 1 point for every EGP 10 spent, and 500 points can be redeemed for EGP 100 off. Points are doubled in the customer's birthday month. Gift cards do not earn points and cannot be exchanged for cash."
+    },
+    {
+      "chunk_id": "contact-01",
+      "section": "Contact",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "text": "Contact\nStore phone: 02 2261 4477. WhatsApp: 010 9988 2211. Email: hello@stride-sportswear.example. Instagram: @stridestore. The store manager is Hana Farouk. Complaints sent by email are answered within 2 working days; complaints about a fitting should be marked for the manager's attention. End of store information guide."
+    }
+  ]
+}

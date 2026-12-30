@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local secrets - keep the key out of git
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Note: the vector index in storage/ is small (a few dozen KB) and is committed
+# on purpose so the project runs straight after cloning. It is rebuilt by
+# `python build_index.py`.
