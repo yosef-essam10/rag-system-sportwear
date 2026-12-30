@@ -55,32 +55,6 @@ sportswear-rag/
 └── .gitignore
 ```
 
-## Quickstart
-
-```bash
-# 1. install (Python 3.10+)
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-
-# 2. add your key: open .env and paste it after GROQ_API_KEY=
-#    free key: https://console.groq.com/keys
-
-# 3. build the index (only needed if storage/ is empty or the PDF changed)
-python build_index.py
-
-# 4. run the UI
-streamlit run app.py               # http://localhost:8501
-
-# 5. or run the API
-uvicorn api:app --reload --port 8000
-curl -s -X POST http://localhost:8000/ask \
-     -H "Content-Type: application/json" \
-     -d '{"question": "What time do you close on Friday?"}'
-```
-
-The index in `storage/` ships with the project, so step 3 is optional: it is there so the project
-runs immediately after `pip install` and a key.
 
 ## Commands
 
